@@ -40,9 +40,12 @@ Read `reachout-context.md` (repo root) first — it defines who ReachOut is, the
 
 5. **Update `data/prospects.csv`**: append new rows; for existing companies where you found materially new evidence, update their row in place (keep the earliest `date_found`, update `evidence_summary`/`source_url`/`fit_score` if it changed, and note what changed in the commit message) rather than creating a duplicate row.
 
-6. **Get new rows into the Google Sheet, without ever replacing what's already there.** The connected Google Drive tools can only create new files, not edit an existing sheet in place, so don't use them for this — creating a new file each run would fragment the data across multiple sheets instead of one canonical record. Instead:
-   - **Default**: after updating the CSV, produce a small, ready-to-paste block (tab-separated, one row per new/updated prospect, same column order as the sheet) of *only* the new or changed rows, and tell the user to paste it into the existing sheet (append to the bottom). Don't regenerate the whole sheet's contents.
-   - **If** `GOOGLE_SHEET_ID` and `GOOGLE_SERVICE_ACCOUNT_JSON` are available as environment variables in this session (one-time setup — ask the user if they want this instead of the paste-in step), run `python scripts/sync_to_sheet.py` to append the new rows directly via the Sheets API.
+6. **Write new rows into the Google Sheet directly, without ever replacing what's already there.** The Sheet is `1GxjJs3GxXpvWKnTGqPnVoCg4eFTi2HZVOnBJehfEAnc` (["ReachOut Corporate Sponsor Prospects"](https://docs.google.com/spreadsheets/d/1GxjJs3GxXpvWKnTGqPnVoCg4eFTi2HZVOnBJehfEAnc/edit), tab `Untitled`). Before touching it, load the `google-workspace` skill and read its `references/sheets.md` if you haven't already this session. Then:
+   - Read the Sheet's current company column (`get_values`, range `Untitled!A:A`) and compare against `data/prospects.csv` to find which rows are genuinely new vs. already present (case-insensitive match on `company`).
+   - Use `append_values` (range `Untitled!A1` — it finds the end of the table itself) to add only the new rows, in the same 11-column order as the CSV header.
+   - If an existing company's evidence materially changed, use `update_values` on that exact row's range (e.g. `Untitled!A5:K5`) rather than appending a duplicate.
+   - Verify with another `get_values` read afterward that the row count and content match the CSV. Never create a new Sheet/file to do this — always write to the same existing Sheet ID above.
+   - This replaces the old paste-ready-block/service-account workaround; `scripts/sync_to_sheet.py` is now legacy and unused.
 
 7. **Commit and push** the updated `data/prospects.csv` (and `data/excluded.csv` if touched) to the current branch with a message summarizing what was added/changed (e.g. "Add 4 new sponsor prospects: Company A, B, C, D").
 
