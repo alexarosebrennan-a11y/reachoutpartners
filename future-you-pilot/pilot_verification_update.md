@@ -8,15 +8,15 @@ Method note: the allowlist covers 20 hosts, so only pilot-company pages could be
 
 | Company | City presence | C1 | C2 | C3 | Score | Role tag | What changed |
 |---|---|---|---|---|---|---|---|
-| Channel 4 | Manchester Yes [Source]; London [Check] | 5 | 5 | 3 | **90** | Possible funder / strong session partner | 4Schools reaches 11–16s, in your age range. C3 lowered: the spend is on its own programmes, and no grants to third parties were seen. |
+| Channel 4 | London Yes, Manchester Yes [Source] | 5 | 5 | 3 | **90** | Possible funder / strong session partner | 4Schools reaches 11–16s, in your age range. C3 lowered: the spend is on its own programmes, and no grants to third parties were seen. |
 | Nike | London Yes [Source]; Manchester Unknown | 5 | 4 | 4 | **88** (London) | Funding prospect, **timing flag** | The Jan 2027 Community Impact Fund round lists no UK city. C3 and C2 lowered. |
 | Landsec | London partial, Manchester partial [Check] | 4 | 4 | 4 | **80** | Funding prospect | Programme and figures confirmed. London and Manchester action not yet opened. |
 | JD Sports | Unknown | 4 | 4 | 4 | **80** if presence confirmed | Funding prospect | Foundation confirmed on the register. £5m and JD UP figures not yet opened. |
 | Wates | Unknown | 4 | 4 | 4 | **80** if presence confirmed | Funding prospect [Check] | The grant-maker is Wates Foundation. Its link to the contractor is unconfirmed. |
 | Autotrader | London Yes, Manchester Yes [Source] | 3 | 3 | 4 | **65** | Funding prospect | London office confirmed. Youth is incidental to its community funds. |
-| Avanti West Coast | Unknown | 4 | 3 | 2 | **63** | Participant, not funder (provisional) | The £2.2m fund headline sits on a host I can't open yet. |
+| Avanti West Coast | Unknown | 4 | 3 | 4 | **73** if presence confirmed | Funding prospect, **timing flag** | Funding scheme confirmed but dated 2020–2022; five-year scheme has likely ended. |
 | WSP | Unknown | 4 | 2 | 2 | **not listable** (C2 below 3) | Participant | Only a £500m social value target and volunteering days were found. |
-| JLR | Unknown | 5 | 4 | 4 | **88** if presence confirmed | Funding prospect [Check] | Not opened; the page redirects to a blocked host. |
+| JLR | Unknown | 5 | 4 | 4 | **88** if presence confirmed | Funding prospect | Foundation confirmed: up to £2.5m in year one, grants to charities for children and young people. |
 | Nuffield Health | — | — | — | — | not ranked | Charity | Confirmed as a registered charity. |
 
 ## Evidence by company
@@ -60,10 +60,16 @@ Method note: the allowlist covers 20 hosts, so only pilot-company pages could be
 **Nuffield Health**
 - Registered charity 205533, income £1.48bn for FY to 31 Dec 2025. Goes on the non-corporate list as a possible session host or connector. [Source: https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/205533/full-print]
 
-## Still blocked: add these hosts for the pilot companies
-- `media.jlr.com` (JLR pages redirect here)
-- `newsdesk.avantiwestcoast.co.uk` (Avanti funding news)
-- `careers.channel4.com`, `www.5percentclub.org.uk`, `www.cypnow.co.uk`
+## Second pass: JLR, Avanti, Channel 4 (hosts added 21 Dec 2026)
+
+**JLR**: the JLR Foundation was announced on 27 Feb 2025 in Gaydon. JLR pledged up to £2.5m in its first year, with funding to grow annually. The Foundation awards grants to charities and NGOs that benefit children and young people, launching in the UK first. The press release names the JLR Foundation Director as Laura Brown (role and source only). Existing programmes: the UK STEM Ambassador Programme has reached 100,000+ students, and the Schools Partnerships Programme reaches 40,000+ students a year in the UK and Ireland. No London or Manchester staffed site found. [Source: https://media.jaguarlandrover.com/news/2025/02/jlr-launches-charitable-foundation-empower-youth-reach-their-full-potential]. Open: has the Foundation published grants or opened applications since launch; any London/Manchester site.
+
+**Avanti West Coast**: the Customer and Communities Investment Scheme launched 23 Oct 2020 with a £2.2m first phase, part of £5.5m over five years. It named "connecting young people with opportunities (education, jobs, skills)" as an eligible theme. [Source: https://newsdesk.avantiwestcoast.co.uk/news/avanti-west-coast-invests-in-its-communities-with-launch-of-gbp-2-2m-fund]. A second round opened 23 Aug 2022 and closed 16 Sep 2022. Railway Children received funding in July 2021 for two workers in the West Midlands. [Source: https://newsdesk.avantiwestcoast.co.uk/news/avanti-west-coast-opens-new-round-of-funding-to-bring-community-projects-to-life]. Both are old: a five-year scheme from 2020 has probably finished. Open: is there a current round; franchise status.
+
+**Channel 4**: apprenticeships page lists hubs in Bristol, Glasgow, Leeds, London and Manchester, so London presence is confirmed. [Source: https://careers.channel4.com/4talent/apprenticeships]
+
+## Still blocked
+`www.5percentclub.org.uk`, `www.cypnow.co.uk`, and every company not in the allowlist.
 
 ## Full list
 About 100 more company sites won't fit the 20-host cap, and wildcards aren't allowed. Unrestricted network access on this environment would let the whole list run.
