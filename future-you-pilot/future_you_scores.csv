@@ -1,35 +1,35 @@
 Company,Sector tags,London presence,Manchester presence,C1,C2,C3,Score,Role tag,Timing flag,Confidence,Detail file
-NBA,Sport,Probable [Check],Event only (2027 game); staff Unknown,5,"5 L / 4 M",5,"100 L / 93 M",Funding prospect,Check Manchester game date,Low,batch_sport_recreation.md
-Google UK,Engineering & Technology,Probable [Check],Unknown,5,5,5,100,Funding prospect,,Low,batch_healthcare_engineering_tech.md
+NBA,Sport,Yes [Check],No staff found; event 2027,5,5 L / 4 M,5,100 L / 93 M,Funding prospect,Check Manchester game date,Low,batch_sport_recreation.md
+Google UK,Engineering & Technology,Yes [Check],Possible [Check],5,5,5,100,Funding prospect,,Low,batch_healthcare_engineering_tech.md
 NBCUniversal,Media & Entertainment,Probable [Check],Unknown,5,5,4,95,Funding prospect,,Low,batch_media_entertainment.md
-Netflix UK,Media & Entertainment,Probable [Check],Unknown,5,"5 L / 4 M",4,95,Funding prospect,,Low,batch_media_entertainment.md
-Virgin Atlantic,Aviation & Transport,Probable [Check],Probable [Check],5,4,5,93,Funding prospect,Five-year pledge may be ending,Low,batch_aviation_motorsport_architecture.md
-ASOS,Fashion & Creative,Probable [Check],Programme only; staff Unknown,4,5,5,92,Funding prospect,,Medium,batch_fashion_creative.md
+Netflix UK,Media & Entertainment,Yes [Check],No evidence,5,5 L / 4 M,4,95,Funding prospect,,Low,batch_media_entertainment.md
+Virgin Atlantic,Aviation & Transport,Partial [Check] (Heathrow),Partial [Check] (airport staff),5,4,5,93,Funding prospect,Five-year pledge may be ending,Low,batch_aviation_motorsport_architecture.md
+ASOS,Fashion & Creative,Yes [Check],No office found,4,5,5,92,Funding prospect,,Medium,batch_fashion_creative.md
 Channel 4,Media & Entertainment,Yes [Source],Yes [Source],5,5,3,90,Possible funder / session partner,,Medium,future_you_pilot_10.csv
-Nike,Sport; Fashion & Creative,Yes [Source],Unknown,5,4,4,88,Funding prospect,No UK city in Jan 2027 fund round,Medium,future_you_pilot_10.csv
-JLR,Motorsport & Automotive; Engineering,Unknown,Unknown,5,4,4,88 if presence,Funding prospect,,Low,future_you_pilot_10.csv
-Spotify UK,Media & Entertainment,Yes [Source],Unknown,4,5,4,87,Funding prospect,,Medium,batch_media_entertainment.md
+Nike,Sport; Fashion & Creative,Yes [Check],Field staff only [Check],5,4,4,88,Funding prospect,No UK city in Jan 2027 fund round,Medium,future_you_pilot_10.csv
+JLR,Motorsport & Automotive; Engineering,No office found,Yes [Source],5,4,4,88 if presence,Funding prospect,,Low,future_you_pilot_10.csv
+Spotify UK,Media & Entertainment,Yes [Check],Yes [Source],4,5,4,87,Funding prospect,,Medium,batch_media_entertainment.md
 Manchester Airports Group,Aviation & Transport,No (Stansted outside London),Yes [Source],4,5,4,87,Funding prospect; venue,,Medium,batch_aviation_motorsport_architecture.md
-Turner & Townsend,Architecture & Built Environment,Unknown,Unknown,4,4,5,85 if presence,Funding prospect,,Low,batch_aviation_motorsport_architecture.md
-L'Oréal UK & Ireland,Beauty & Personal Care,Probable [Check],Unknown,5,4,3,83,Possible funder,,Low,batch_beauty_personal_care.md
+Turner & Townsend,Architecture & Built Environment,Yes [Check],Yes [Check],4,4,5,85 if presence,Funding prospect,,Low,batch_aviation_motorsport_architecture.md
+L'Oréal UK & Ireland,Beauty & Personal Care,Yes [Source],Partial [Source] (distribution centre),5,4,3,83,Possible funder,,Low,batch_beauty_personal_care.md
 Warner Bros. Discovery UK,Media & Entertainment,Probable [Check],Unknown,5,4,3,83,Possible funder,Leavesden is outside both cities,Low,batch_media_entertainment.md
-Landsec,Architecture & Built Environment,Partial [Check],Partial [Check],4,4,4,80,Funding prospect,,Medium,future_you_pilot_10.csv
-Bupa UK,Healthcare & Medicine,Probable [Check],Programme link; staff Unknown,4,4,4,80,Funding prospect,,Low,batch_healthcare_engineering_tech.md
-OpenAI UK,Engineering & Technology,Probable [Check],Unknown,4,4,4,80,Funding prospect,,Low,batch_healthcare_engineering_tech.md
-AHMM,Architecture & Built Environment,Probable [Check],Unknown,4,4,4,80,Funding prospect,,Low,batch_aviation_motorsport_architecture.md
+Landsec,Architecture & Built Environment,Yes [Check],No office found,4,4,4,80,Funding prospect,,Medium,future_you_pilot_10.csv
+Bupa UK,Healthcare & Medicine,Yes [Check],Yes [Check],4,4,4,80,Funding prospect,,Low,batch_healthcare_engineering_tech.md
+OpenAI UK,Engineering & Technology,Yes [Source],No evidence,4,4,4,80,Funding prospect,,Low,batch_healthcare_engineering_tech.md
+AHMM,Architecture & Built Environment,Yes [Check],No studio found,4,4,4,80,Funding prospect,,Low,batch_aviation_motorsport_architecture.md
 Boots UK,Beauty & Personal Care,Shops (partial),Shops (partial),4,4,4,80,Funding prospect,Charitable Trust focuses on Nottinghamshire,Medium,batch_beauty_personal_care.md
 Disney UK & Ireland,Media & Entertainment,Probable [Check],Unknown,4,4,4,80,Funding prospect,,Low,batch_media_entertainment.md
 Sony Music UK,Media & Entertainment,Probable [Check],Unknown,4,4,4,80,Funding prospect,,Low,batch_media_entertainment.md
 Warner Music UK,Media & Entertainment,Probable [Check],Unknown,4,4,4,80,Funding prospect,,Low,batch_media_entertainment.md
-JD Sports,Sport; Fashion & Creative,Unknown,Unknown,4,4,4,80 if presence,Funding prospect,,Low,future_you_pilot_10.csv
-Wates,Architecture & Built Environment,Unknown,Unknown,4,4,4,80 if presence,Funding prospect [Check],,Low,future_you_pilot_10.csv
-Avanti West Coast,Aviation & Transport,Unknown,Unknown,4,3,4,73 if presence,Funding prospect,Funding scheme dated 2020-2022,Low,future_you_pilot_10.csv
+JD Sports,Sport; Fashion & Creative,No,"Yes, Greater Manchester [Check]",4,4,4,80 if presence,Funding prospect,,Low,future_you_pilot_10.csv
+Wates,Architecture & Built Environment,Probable [Check],Probable [Check],4,4,4,80 if presence,Funding prospect [Check],,Low,future_you_pilot_10.csv
+Avanti West Coast,Aviation & Transport,Yes [Check],Station staff [Check],4,3,4,73 if presence,Funding prospect,Funding scheme dated 2020-2022,Low,future_you_pilot_10.csv
 Universal Music UK,Media & Entertainment,Probable [Check],Unknown,4,4,3,75,Possible funder,,Low,batch_media_entertainment.md
 The Body Coach,Sport & Recreation,Unknown,Unknown,4,4,3,75,Possible funder,Foundation grants not yet open,Low,batch_sport_recreation.md
 adidas UK,Fashion; Sport,Probable [Check],Possible [Check],4,4,3,75,Possible funder,,Low,batch_fashion_creative.md
 Marks & Spencer,Fashion & Creative,Probable [Check],Shops (partial),3,4,4,72,Funding prospect,,Medium,batch_fashion_creative.md
 Primark,Fashion & Creative,Shops (partial),Shops (partial),3,4,4,72,Funding prospect,,Medium,batch_fashion_creative.md
-Bruntwood,Architecture & Built Environment,Unknown,Probable [Check],3,4,4,72,Funding prospect,,Low,batch_aviation_motorsport_architecture.md
+Bruntwood,Architecture & Built Environment,None found,Yes [Check],3,4,4,72,Funding prospect,,Low,batch_aviation_motorsport_architecture.md
 EDF UK,Engineering & Technology,Probable [Check],Unknown,4,3,3,68,Possible funder,,Low,batch_healthcare_engineering_tech.md
 Lush,Beauty & Personal Care,Yes [Source],Shops (partial),4,3,3,68,Possible funder,Charity Pot status unclear,Low,batch_beauty_personal_care.md
 MediaCityUK,Architecture & Built Environment,No,Yes [Source],3,4,3,67,Possible funder; connector,,Medium,batch_aviation_motorsport_architecture.md

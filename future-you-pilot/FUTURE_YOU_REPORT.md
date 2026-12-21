@@ -84,3 +84,6 @@ Date: 21 December 2026. Built from the four sheets in the internal FY prospects 
 2. Check whether each funder's cycle can produce a decision by March 2027: Nike (no UK city in Jan 2027), Virgin Atlantic (five-year pledge), Avanti (older scheme), Boots (Nottinghamshire trust).
 3. Add 9–14 age fit as a check on every programme before approaching.
 4. Close the Motorsport & Automotive and Healthcare gaps in Manchester with targeted searches.
+
+## 7. Update after city presence check (21 Dec 2026)
+See `presence_check.md`. Key changes: Manchester now also lists JLR (88), Spotify (87), Turner & Townsend (85), Bupa (80), JD Sports (80, Bury), Wates (80, probable) and Avanti (73); Landsec is removed from Manchester (no office found). Turner & Townsend joins the London list; Autotrader drops out. Healthcare is covered in both cities; Motorsport & Automotive has JLR in Manchester only. Most evidence is search-summary [Check]; a few pages were opened [Source]. The sections above predate this update where they differ.
